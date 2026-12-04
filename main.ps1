@@ -1,4 +1,4 @@
-$scriptVersion = "1.2.0"
+$scriptVersion = "1.2.1"
 
 try {
     Add-Type -AssemblyName PresentationFramework -ErrorAction Stop
